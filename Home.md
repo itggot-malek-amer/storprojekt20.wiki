@@ -41,3 +41,13 @@ Jag lyckades att uppdatera min DELETE del i CRUD-elementen och även så att INS
 
 Nästa gång?
 Nästa gång ska jag försöka fixa i min slimfil hur mina workouts visas till användaren. Alltså så att namnet på workouten kommer först och därefter alla komponeneter och så repeteras det för varje workut. Sedan ska jag göra så man själv kan skapa ytterligare moves som man vill läga till i sina workouts samt så man kan uppdatera sina workouts. Alltså implementera INSERT samt UPDATE elementet av CRUD.
+
+2020-03-19
+Vad har du gjort?
+Idag har jag inte skrivit så mycket fysisk kod men istället funderat på mer teoretisk kod. Jag snackade även med Emil idag och gik igenom vad jag behövde lägga till. Jag ska fokusera mer på att ha restful routs och försöka dela upp mina mappar i user och workouts med dedikerade slim-filer. JAg ska även försöka implementera Update ifrån CRUD elementet.
+
+Vad gick bra? 
+Jag fick en ide om hur jag ska skriva min kod så att när jag visar skapade workouts blir det bättre. Jag ska då länga ifrån min en sida till en annan sida för varje workout man har skapat. Den länken leder till en ny slimfil som visar all information om just den workouten.
+
+Nästa gång? 
+Det jag skrev i "vad har jag gjort" + försöka implementera ett kategori system för att kunna kategorisera varje workout.
